@@ -19,7 +19,7 @@ const employees = {
     email: "samueyenebetnamekina@gmail.com",
     website: "yenebetenamekina.com",
     company: "Yene Bet Ena Mekina",
-    photo: "public/favicon.svg",
+    photo: "photo/yenebet.png",
     whatsapp: "+251911531893",
     linkedin: "https://linkedin.com"
   },
